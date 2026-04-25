@@ -1,0 +1,86 @@
+=QUESTION GENERATION START=
+
+**Topics Confirmed:** Cloud Readiness Assessment · 6R Migration Strategies · TCO & ROI · Security & Compliance · Performance & Dependency Analysis · Cloud Maturity Model
+**Platform Focus:** AWS and Azure (mixed)
+**Difficulty:** All Extremely Hard · 30 Questions
+
+---
+
+**Question 1.**
+Your team at Capgemini is conducting a cloud readiness assessment for a client's flagship e-commerce platform. The application is a monolithic Java EE system running on on-premise bare-metal servers with a proprietary Oracle RAC database cluster. The system processes approximately 50,000 transactions per day and has hard-coded IP addresses throughout the application code for internal service communication. The client's development team has limited experience with containerisation or CI/CD pipelines, and the application has not been significantly modified in four years. Using the cloud readiness scoring model, the assessment team must assign a readiness score and recommend the most appropriate immediate next step.
+
+Given the tightly coupled architecture, proprietary database dependency, hard-coded networking, and low DevOps maturity, what readiness score range and immediate next action best describes this application's situation?
+
+A. The application should be scored in the 76–100 range because bare-metal servers can be replicated using dedicated EC2 instances on AWS, and Oracle RAC can be migrated to Amazon RDS for Oracle without significant changes, making the application nearly ready for cloud migration.
+
+B. The application should be scored in the 0–25 range because the combination of hard-coded IP addresses, Oracle RAC dependency, monolithic architecture, and lack of DevOps capability indicates the application is not ready for migration and requires a full infrastructure and architecture modernisation programme before any cloud workload transition begins.
+
+C. The application should be scored in the 51–75 range because while there are architectural concerns, the core transactional workload is well-understood and the team could lift-and-shift the monolith to EC2 instances while resolving database and networking issues in parallel, placing it in partial readiness.
+
+D. The application should be scored in the 26–50 range because the most significant gap is the team's DevOps capability rather than the application architecture itself, and infrastructure modernisation training combined with a rehosting pilot would address the primary readiness gaps identified in the assessment.
+
+---
+
+**Question 2.**
+A Capgemini engagement team is assessing a financial services client's portfolio of 40 applications for cloud migration to Azure. During dependency mapping, the team discovers that 12 applications share a single on-premise Microsoft SQL Server cluster, 8 applications integrate with an in-house-built SOAP-based identity service, and 6 applications write directly to a shared NAS storage device using mapped drive letters. Three of the 12 database-dependent applications also have regulatory requirements under local financial regulations that prohibit customer data from residing outside the country's borders, preventing public cloud hosting.
+
+When sequencing the migration of these 40 applications, which approach best applies dependency mapping and compliance constraint principles from the cloud readiness framework?
+
+A. You should migrate all 40 applications simultaneously to Azure using Azure Migrate, since the shared SQL Server cluster can be replicated to Azure SQL Managed Instance and all compliance concerns can be addressed retrospectively by applying Azure Policy data residency controls after the migration is complete.
+
+B. You should first retire the SOAP-based identity service by replacing it with Azure Active Directory, then migrate the NAS-dependent applications to Azure Blob Storage, and finally retain the three regulated applications on-premise, treating the SQL Server cluster migration as the last step after all dependencies are resolved.
+
+C. You should begin by identifying and isolating the three compliance-restricted applications for retention on-premise, then address the shared SQL Server cluster by migrating the nine non-restricted database applications first to Azure SQL Managed Instance, modernise the SOAP identity service in parallel, and sequence NAS-dependent applications after storage dependency resolution, ensuring downstream services are never migrated before their dependencies.
+
+D. You should rehost all 40 applications to Azure IaaS VMs first to achieve a quick cloud presence, then iteratively resolve the SQL Server cluster, SOAP identity service, and NAS storage dependencies through post-migration refactoring, treating the compliance restrictions as a configuration matter that Azure Government regions can resolve.
+
+---
+
+...(other questions)
+
+---
+
+**Question 30.**
+A Capgemini client is finalising the business case for migrating their entire on-premise data centre (150 servers) to AWS over 18 months. The CFO presents a challenge: the on-premise data centre lease has 3 years remaining with an early termination fee of £500,000, the hardware has a net book value of £1.2M on the balance sheet, and the finance team is accounting for hardware depreciation over 5 years. The migration cost is estimated at £350,000. Projected cloud savings are £280,000 per year in operational costs. The CFO asks whether the ROI calculation should include the early termination fee and hardware write-down as migration costs.
+
+Applying rigorous financial modelling principles and the ROI formula, which answer correctly addresses the CFO's question and calculates the adjusted ROI?
+
+A. The early termination fee (£500,000) and hardware write-down are not migration costs and should be excluded from the ROI calculation; they are existing financial commitments that will be incurred regardless of the migration decision, and the ROI formula should only include incremental costs directly caused by the migration decision itself, meaning the migration cost is £350,000 and the ROI over 3 years is ((£840,000 savings – £350,000 migration cost) / £350,000) × 100 = 140%.
+
+B. Both the early termination fee (£500,000) and the accelerated hardware depreciation write-down (the remaining net book value that would be written off early) should be included as migration costs because they are direct financial consequences of the decision to migrate; the total migration cost is £350,000 + £500,000 + £1,200,000 = £2,050,000, and the 3-year ROI is ((£840,000 – £2,050,000) / £2,050,000) × 100 = –59%, making the migration financially negative over 3 years.
+
+C. The early termination fee (£500,000) is a direct and avoidable cost of the migration decision and must be included as a migration cost; the hardware net book value write-down must be assessed separately — if the hardware can be sold or redeployed, its residual value offsets the write-down, but the sunk cost portion of depreciation already recognised should be excluded as a sunk cost; the adjusted migration cost is £350,000 + £500,000 = £850,000 (excluding hardware write-down pending residual value assessment), giving a 3-year ROI of ((£840,000 – £850,000) / £850,000) × 100 = –1.2%, which signals to the CFO that the business case is marginal over 3 years and the model should extend to a 4–5 year horizon where cumulative savings (£1,120,000–£1,400,000) exceed total migration costs and produce a positive ROI.
+
+D. The ROI calculation should exclude both the early termination fee and the hardware write-down because these are capital expenditure items governed by accounting standards (IAS 16 for hardware depreciation and IAS 37 for contractual provisions) that must be reported separately in the financial statements and cannot be combined with operational ROI calculations without violating IFRS accounting standards, meaning the ROI model is a standalone operational analysis and financial accounting adjustments are a separate workstream for the client's finance team.
+
+---
+
+# ANSWER KEY & EXPLANATIONS
+
+---
+
+**Question 1**
+**Correct Answer: B**
+**Question Tag:** Cloud Readiness Assessment — Scoring
+**Difficulty:** Extremely Hard
+**Brief Explanation:** The combination of hard-coded IP addresses, Oracle RAC (a proprietary clustered database with no straightforward managed cloud equivalent), monolithic Java EE architecture, and near-zero DevOps maturity maps squarely to the 0–25 "not ready" band. Option A incorrectly assumes Oracle RAC can be trivially migrated to RDS. Option C incorrectly scores a fundamentally coupled, unmigratable architecture as partially ready. Option D misidentifies the primary gap as skills rather than architectural constraints — DevOps training cannot resolve hard-coded networking or Oracle RAC dependency.
+
+---
+
+**Question 2**
+**Correct Answer: C**
+**Question Tag:** Dependency Mapping — Migration Sequencing
+**Difficulty:** Extremely Hard
+**Brief Explanation:** Dependency mapping requires that services never migrate before their dependencies are stable, and compliance-restricted workloads must be identified and retained before the migration sequence is designed. Option A's simultaneous migration ignores sequencing and treats compliance retrospectively. Option B correctly starts with compliance isolation but sequences the SQL cluster last — which is incorrect since database dependencies should be resolved for non-restricted applications first. Option D's rehost-everything-first approach transfers the same architectural problems into the cloud and treats compliance restrictions as a configuration issue, which is incorrect under data residency regulations.
+
+---
+
+**Question 30**
+**Correct Answer: C**
+**Question Tag:** ROI — Financial Modelling and Sunk Costs
+**Difficulty:** Extremely Hard
+**Brief Explanation:** The early termination fee is an avoidable, incremental cost caused directly by the migration decision and must be included. The hardware net book value involves sunk cost reasoning — depreciation already recognised is a sunk cost and should not be included, but residual (realisable) value, if the hardware can be sold or redeployed, offsets the write-down and is a migration benefit, not a cost. The resulting ROI of –1.2% over 3 years signals a marginal business case at 3 years but a positive one at 4–5 years, which is the analytically honest answer the CFO needs to make an informed decision. Option A incorrectly excludes the early termination fee — it is directly caused by and avoidable without the migration decision. Option B incorrectly includes the full net book value as a migration cost (sunk cost error). Option D incorrectly uses IFRS accounting standards to justify excluding relevant financial consequences from an ROI model — these are separate analytical frameworks.
+
+---
+
+*Would you like another set of 30 questions on the same topics, a fresh set with different scenario types, questions focused on a specific topic area, or a mix of difficulty levels?*

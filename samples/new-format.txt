@@ -1,0 +1,33 @@
+=QUESTION GENERATION START=
+
+---
+
+**Question 1.** During a DevSecOps onboarding session at your organization, a senior engineer explains that the team recently transitioned from a traditional DevOps model to a DevSecOps model. A junior developer asks why this shift was necessary, pointing out that the previous model already had a dedicated security review stage before every major release. The senior engineer wants to explain the core philosophical difference between the two models and why the timing of security integration matters in modern software delivery.
+
+How should the senior engineer best explain the fundamental advantage of DevSecOps over traditional DevOps security practices?
+
+A. The senior engineer should explain that DevSecOps removes the need for a dedicated security team entirely, replacing human reviewers with automated tools that run faster and more consistently than manual reviews ever could, which is why the transition was made.
+
+B. The senior engineer should explain that DevSecOps integrates security checks continuously throughout every stage of the pipeline — from code commit to deployment — so that vulnerabilities are caught early when they are cheapest to fix, rather than being discovered late in a manual review gate that slows delivery and misses issues introduced during development.
+
+C. The senior engineer should explain that DevSecOps is primarily valuable because it allows developers to bypass traditional security review gates during urgent releases, using automated scanning results as sufficient proof of security compliance without requiring further human validation.
+
+D. The senior engineer should explain that DevSecOps is important mainly because it satisfies compliance framework requirements such as ISO 27001 and SOC2, and that the pipeline automation is designed primarily to generate audit evidence rather than to actively detect and prevent vulnerabilities during development.
+
+---
+
+... (truncated for brevity) ...
+
+# =ANSWER KEY & EXPLANATIONS=
+
+---
+
+**Question 1**
+**Correct Answer: B**
+**Question Tag:** DevSecOps Fundamentals — DevOps vs DevSecOps
+**Difficulty:** Medium
+**Brief Explanation:** DevSecOps integrates security at every stage of the pipeline rather than treating it as a late-stage gate. Option B correctly captures the core principle — continuous, early security integration — and the cost-of-remediation argument that underpins "shift left" philosophy.
+
+---
+
+**=QUESTION GENERATION COMPLETE=**

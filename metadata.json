@@ -1,0 +1,5 @@
+{
+  "name": "MCQ Mastery & Analytics",
+  "description": "A comprehensive MCQ application with admin and student roles, featuring detailed performance analytics and JSON-based test distribution.",
+  "requestFramePermissions": []
+}
